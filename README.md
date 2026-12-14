@@ -1,0 +1,1 @@
+# snowflake-gcp-snowpipe-ingestion
