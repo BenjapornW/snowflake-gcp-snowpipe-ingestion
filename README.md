@@ -13,6 +13,8 @@ A simple data engineering project showing how to connect **Google Cloud Storage 
 
 ## 📁 Project Files
 
+![Project Files](img/snowpipe-project-cover-purple.png)
+
 * `setup_gcp_snowflake_integration.sql` – Sets up the database (`RAW`), schema (`GCP`), warehouse (`DEVELOPMENT`), and GCS storage integration.
 * `load_json_from_gcs_stage.sql` – Creates the external stage, JSON table, and loads JSON data manually.
 * `setup_gcp_pubsub_notification_integration.sql` – Connects Snowflake to the GCP Pub/Sub subscription.
